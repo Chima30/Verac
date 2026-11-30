@@ -4,7 +4,7 @@ Paying a contractor in a DAO takes more than sending money. Someone has to check
 
 I built **Verac** to help with that. Its AI agents investigate invoices and grant applications, flag problems and prepare payment requests. People make the funding decisions. On QoreChain, the contracts check the required approvals and enforce spending limits. The AI doesn't get to approve its own payments.
 
-**[Try Verac — three short tours, no sign-in needed](https://verac-web.vercel.app/start)** · [Open the app](https://verac-web.vercel.app/dashboard) · [Live Proof](https://verac-web.vercel.app/proof) · [Demo recording guide](docs/DEMO_SCRIPT.md)
+**[Try Verac — three short tours, no sign-in needed](https://verac-app.vercel.app/start)** · [Open the app](https://verac-app.vercel.app/dashboard) · [Live Proof](https://verac-app.vercel.app/proof) · [Demo recording guide](docs/DEMO_SCRIPT.md)
 
 Built for **QoreChain's Build Before Q-Day** hackathon, in the **Post-Quantum AI Agents** category. Everything runs on **Diana testnet** (EVM chain ID `9800`) with test QOR, not real funds.
 
@@ -81,7 +81,7 @@ Most refusals came from the contract. One direct-transfer attempt was rejected b
 
 On **18 November 2026**, Verac's Q-Day drill proof was accepted. The attacker bot had the drill account's classical key but took no funds.
 
-**[View Live Proof](https://verac-web.vercel.app/proof)** — the page checks recorded chain evidence. The repository also has a `pnpm proof:check` command to recheck documented transaction hashes. The latest figures I reported were **101 of 101 proof checks** and approximately **575 automated tests**; the live CI and proof output are the source of truth as these totals change.
+**[View Live Proof](https://verac-app.vercel.app/proof)** — the page checks recorded chain evidence. The repository also has a `pnpm proof:check` command to recheck documented transaction hashes. The latest figures I reported were **101 of 101 proof checks** and approximately **575 automated tests**; the live CI and proof output are the source of truth as these totals change.
 
 | Date | Recorded result | Details |
 |---|---|---|
